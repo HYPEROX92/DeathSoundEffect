@@ -1,0 +1,5 @@
+name: DeathSound
+version: 1.0
+main: me.deathsound.DeathSoundPlugin
+api-version: '26.3'
+softdepend: [Duels]

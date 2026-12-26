@@ -1,0 +1,3 @@
+radius: 100    # blocks from the death; 0 = everyone on the server hears it
+volume: 1.0
+pitch: 1.0
